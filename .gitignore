@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+.streamlit/secrets.toml
+
+# HuggingFace model cache (large — don't commit)
+~/.cache/huggingface/

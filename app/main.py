@@ -45,7 +45,7 @@ def main():
     # ── Sidebar ──────────────────────────────────────────────
     with st.sidebar:
         st.title("🧠 Sentiment Analyzer")
-        st.caption("BSAI First Project · Powered by HuggingFace Transformers")
+        st.caption(" First · Powered by HuggingFace Transformers")
         st.divider()
         st.subheader("📋 History")
         history = get_history()
@@ -64,7 +64,7 @@ def main():
             st.info("No history yet. Analyze some text!")
         st.divider()
         st.markdown("**Model:** `distilbert-base-uncased-finetuned-sst-2-english`")
-        st.markdown("**Made by:** BSAI Student")
+        st.markdown("**Made by:** MARYAM SOHAIL AHMED")
 
     # ── Main area ────────────────────────────────────────────
     st.title("AI Sentiment Analyzer 🧠")

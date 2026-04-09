@@ -143,6 +143,8 @@ pytest tests/ -v
 | "The meeting is scheduled for 3pm." | 😐 NEUTRAL | — |
 | "Pakistan just won the match!" | 😊 POSITIVE | 97.4% |
 | "The product is okay I guess." | 😐 NEUTRAL | — |
+<img width="412" height="311" alt="sentiment-analyzer-appscreenshot" src="https://github.com/user-attachments/assets/00a4b5df-6e0b-4af3-bc93-1757f4bc694f" />
+
 
 
 ---

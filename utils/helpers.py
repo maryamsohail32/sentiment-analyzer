@@ -14,7 +14,7 @@ def clean_text(text: str) -> str:
     - Strips leading/trailing whitespace
     - Collapses multiple spaces/newlines
     - Removes URLs
-    - Removes excessive punctuation repetition (e.g. '!!!!!!' → '!')
+    - Removes excessive punctuation repetition (e.g. '!!!!!!' → '!!')
     - Normalises unicode
     """
     text = text.strip()
@@ -24,7 +24,7 @@ def clean_text(text: str) -> str:
     # collapse multiple spaces / newlines
     text = re.sub(r"\s+", " ", text)
     # collapse repeated punctuation
-    text = re.sub(r"([!?.]){2,}", r"\1", text)
+    text = re.sub(r"([!?.]){2,}", r"\1\1", text)
     return text.strip()
 
 

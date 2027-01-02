@@ -7,7 +7,7 @@ def confidence_band(score):
     Raises ValueError for scores outside that range instead of silently
     clamping them, so a broken model response is visible during testing.
     """
-    if score is None or not 0.0 <= float(score) <= 1.0:
+    if score is None or isinstance(score, bool) or not 0.0 <= float(score) <= 1.0:
         raise ValueError("confidence score must be between 0 and 1")
     score = float(score)
     if score >= 0.80:
